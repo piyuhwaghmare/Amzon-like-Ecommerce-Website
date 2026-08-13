@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Ensure body and html have visible background */
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff !important;
+  min-height: 100vh;
+  color: #000000 !important;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  background-color: transparent !important;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after,
+html::before,
+html::after,
+#root::before,
+#root::after {
+  display: none !important;
+  content: none !important;
+}
